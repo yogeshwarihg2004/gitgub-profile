@@ -1,0 +1,24 @@
+body {
+    font-family: Arial;
+    padding: 40px;
+}
+nav {
+    background: #222;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+}
+form {
+    width: 300px;
+}
+
+input, textarea {
+    width: 100%;
+    margin: 8px 0;
+    padding: 8px;
+}
